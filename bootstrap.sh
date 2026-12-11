@@ -69,6 +69,8 @@ export GRADLE_USER_HOME="\$GOINFRE/gradle-home"
 # разных версий убивают друг друга), и явный путь к серверной части
 export ADB="\$ANDROID_HOME/platform-tools/adb"
 export SCRCPY_SERVER_PATH="\$GOINFRE/scrcpy/scrcpy-server"
+# Алиасы
+alias scr='scrcpy --max-size 1024 --stay-awake'
 export PATH="\$HOME/.local/bin:\$GOINFRE/flutter/bin:\$GOINFRE/android-studio/bin:\$PUB_CACHE/bin:\$ANDROID_HOME/cmdline-tools/latest/bin:\$ANDROID_HOME/platform-tools:\${JAVA_HOME:+\$JAVA_HOME/bin:}\$PATH"
 $END
 EOF
