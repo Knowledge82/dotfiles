@@ -10,7 +10,7 @@
 set -euo pipefail
 
 # ─── Настройки — поправь под себя ────────────────────────────────────────────
-GIT_NAME="Valera"                       # как подписывать коммиты
+GIT_NAME="Valera Campus 42"                       # как подписывать коммиты
 GIT_EMAIL="15800677+Knowledge82@users.noreply.github.com"  # noreply GitHub: коммиты привязаны к аккаунту, реальный email скрыт
 GOINFRE="$HOME/goinfre"
 ANDROID_API="35"                        # platform / build-tools
